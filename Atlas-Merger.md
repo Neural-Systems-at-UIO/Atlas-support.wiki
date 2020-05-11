@@ -1,6 +1,4 @@
-# Atlas Merger
-
-A script for merging volumetric segmentations from multiple NIfTI images.
+This wiki page describes the use of the Merger script for merging volumetric segmentations from multiple NIfTI images.
 
 [\\\win-evs\nesys\NESYS_Tools\Merger](\\win-evs\nesys\NESYS_Tools\Merger)
 
